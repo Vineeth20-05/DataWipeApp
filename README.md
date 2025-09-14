@@ -3,7 +3,7 @@
 DataWipeApp is an Android app that simulates Quick and Multi-pass Data Wipe.
 
 ## Features
-- Quick Wipe simulation (0%, 25%, 50%, 75%, 100%)
+- Quick Wipe simulation 
 - Multi-pass Wipe simulation
 - Logs progress
 - Confirmation dialog
